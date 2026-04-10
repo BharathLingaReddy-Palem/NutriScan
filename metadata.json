@@ -1,0 +1,5 @@
+{
+  "name": "NutriScan AI",
+  "description": "Identify food from images, get recipes, and track nutritional information with AI.",
+  "requestFramePermissions": []
+}
